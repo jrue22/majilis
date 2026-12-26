@@ -1,0 +1,40 @@
+:root{
+  --bg: #f6efe4;
+  --text: #2b2118;
+  --accent: #8c3b2a;
+  --muted: #7a6a58;
+}
+
+*{
+  box-sizing: border-box;
+}
+
+body{
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Georgia, serif;
+  line-height: 1.6;
+}
+
+header,
+main,
+footer{
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.5rem 1 rem;
+}
+
+nav{
+  display: flex;
+  gap: 1.25 rem;
+}
+
+a{
+  color: var(--accent);
+}
+
+footer{
+  color: var(--muted)
+  font-style: italic;
+}
