@@ -25,9 +25,9 @@ function setTheme(theme) {
 
 toggle.addEventListener("click", () => {
     const current = document.documentElement.dataset.theme;
-    setTheme(current === "dark" ? "light");
+    setTheme(current === "dark" ? "light" : "dark");
 });
 
 const saved = localStorage.getItem("theme");
-const prefersDark = window.matchMedia("(prefers-color-scheme: dark").matches;
+const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
 setTheme(saved || (prefersDark ? "dark" : "light"));
