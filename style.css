@@ -5,6 +5,24 @@
   --muted: #7a6a58;
 }
 
+:root[data-theme="dark"]{
+  --bg: #1f1812;
+  --text: #efe4d4;
+  --accent: #e0a06a;
+  --muted: #a8977f;
+}
+
+button{
+  font: inherit;
+  color: var(--text);
+  background: none;
+  border: 1px solid var(--muted);
+  border-radius: 4px;
+  padding: 0.3rem 0.8rem;
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
 *{
   box-sizing: border-box;
 }

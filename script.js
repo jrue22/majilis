@@ -13,3 +13,21 @@ for (const entry of interests){
     li.append(label, entry.item);
     list.append(li); 
 }
+
+const toggle = document.querySelector("#theme-toggle");
+
+function setTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    toggle.setAttribute("aria-pressed", theme === "dark");
+    toggle.textContent = theme === "dark" ? "Light the lamps" : "Dim the lamps";
+    localStorage.setItem("theme", theme);
+}
+
+toggle.addEventListener("click", () => {
+    const current = document.documentElement.dataset.theme;
+    setTheme(current === "dark" ? "light");
+});
+
+const saved = localStorage.getItem("theme");
+const prefersDark = window.matchMedia("(prefers-color-scheme: dark").matches;
+setTheme(saved || (prefersDark ? "dark" : "light"));
