@@ -1,0 +1,14 @@
+# Secrets
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Databases
+*.db
+*.sqlite
+
+# Windows and OneDrive clutter
+Thumbs.db
+desktop.ini
