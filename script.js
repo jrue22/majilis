@@ -4,7 +4,7 @@ const interests = [
     {label: "Building", item: "Majlis and Doma"},
 ];
 
-const list = document.querySelector("#interests");
+const list = document.querySelector("#interests-list");
 
 for (const entry of interests){
     const li = document.createElement("li");
